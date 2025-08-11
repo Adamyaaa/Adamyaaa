@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&background=0D1117&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A0;Machine+Learning+Enthusiast+%F0%9F%A4%96;Problem+Solver+%E2%9A%A1)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&background=0D1117&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A0;Machine+Learning+Enthusiast+%F0%9F%A4%96;FinTech+Developer+%F0%9F%92%B0)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 
@@ -16,11 +16,11 @@
 
 ```yaml
 name: "Adamyaaa"
-role: "Full Stack Developer & Problem Solver"
+role: "Full Stack Developer & FinTech Enthusiast"
 location: "India 🇮🇳"
-current_focus: ["Web Development", "DSA", "Machine Learning"]
-learning: ["Advanced React", "System Design", "ML Algorithms"]
-hobbies: ["Competitive Programming", "Open Source", "Tech Blogging"]
+current_focus: ["Web Development", "DSA", "Financial Technology"]
+learning: ["Advanced React", "System Design", "Blockchain & DeFi"]
+hobbies: ["Competitive Programming", "Trading Analytics", "Tech Blogging"]
 ```
 
 ### 🔭 What I'm Working On
@@ -89,22 +89,6 @@ hobbies: ["Competitive Programming", "Open Source", "Tech Blogging"]
 
 ### 📈 Contribution Graph
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adamyaaa&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B35&area=true&hide_border=true" />
-
-</div>
-
----
-
-## 🏅 Achievements & Metrics
-
-<div align="center">
-
-### 💡 Problem Solving Stats
-<img src="https://leetcard.jacoblin.cool/Adamyaaa?theme=dark&font=Noto%20Sans&ext=contest" />
-
-### 📊 Coding Activity
-<!--START_SECTION:waka-->
-<!-- This section will show your weekly coding stats -->
-<!--END_SECTION:waka-->
 
 </div>
 
