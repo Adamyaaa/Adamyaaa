@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Adamya jain</h1>
-<h3 align="center">passionate about problem solving, backend development and a little bit about ai stuff</h3>
+<h3 align="center">backend,genai guy</h3>
 
-- 🌱 I’m currently learning **Next.Js, Nest.Js**
+- 🌱 I’m currently learning **Nest.Js**
 
 - 🤝 I’m looking for help with [Vericode](https://github.com/Adamyaaa/ece-platform)
 
