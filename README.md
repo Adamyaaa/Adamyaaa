@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Adamya Jain 👋</h1>
+<h1 align="center">Hi, I'm Adamya Jain </h1>
 <h3 align="center">Backend Engineer building GenAI-powered products</h3>
 
 <p align="center">
@@ -7,16 +7,16 @@ I design and ship backend systems end-to-end — APIs, databases, and infra — 
 
 ---
 
-### 🚀 Currently
+###  Currently
 
-- 🌱 Learning **NestJS**
-- 🤝 Looking for collaborators on [**Vericode**](https://github.com/Adamyaaa/ece-platform) — an ECE learning platform
-- 💬 Ask me about backend architecture, Postgres/Supabase, or LLM tooling
-- 📫 **jainadamya13@gmail.com**
+-  Learning **NestJS**
+-  Looking for collaborators on [**Vericode**](https://github.com/Adamyaaa/ece-platform) — an ECE learning platform
+-  Ask me about backend architecture, Postgres/Supabase, or LLM tooling
+-  **jainadamya13@gmail.com**
 
 ---
 
-### 🧩 Featured Projects
+###  Featured Projects
 
 **[Vyapar AI](https://github.com/Adamyaaa/VYAPAR-AI)** — full-stack ledger & bookkeeping platform for small merchants
 `React` `TypeScript` `FastAPI` `Node/Express` `Supabase (Postgres)`
